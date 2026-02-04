@@ -5,7 +5,8 @@
 #include <Adafruit_PWMServoDriver.h>
 #include <TurtleReceiver.h>
 
-// void setup() { # Find MAC Address
+// Mac Address: {0xec, 0xe3, 0x34, 0x21, 0x80, 0xd0} // MyoTronic
+// void setup() {
 //   Serial.begin(115200);
 //   WiFi.mode(WIFI_MODE_APSTA);
 //   Serial.print("MAC address: "); Serial.println(WiFi.macAddress());
